@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Clock: countdown to human-level AI</title>
+<meta name="description" content="A countdown to a symbolic AGI date, with fresh AI news and sources.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light}body{margin:0}small{color:var(--mut)}footer{margin-top:32px}
+
+:root{--bg:#eef1f7;--fg:#111628;--mut:#545d78;--line:#c9d0e2;--card:#fff;--acc:#3b33d6;--hot:#c2255c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Onest,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,.num{font-family:Unbounded,system-ui,sans-serif;text-wrap:balance}
+h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2;margin:0 0 8px}
+h2{font-size:1.15rem;margin:48px 0 12px}
+.sub,.meta{color:var(--mut)}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:28px 0 12px}
+.clock div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 4px;text-align:center;min-width:0}
+.num{display:block;font-size:clamp(1.4rem,7vw,2.8rem);font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums}
+.clock small,.meta{font:500 .75rem JetBrains Mono,monospace}
+.note{border:1px dashed var(--hot);border-radius:6px;padding:10px 14px;font-size:.9rem}
+ul{list-style:none;padding:0;margin:0}
+li{border-top:1px solid var(--line);padding:16px 0}
+li h3{margin:4px 0;font-size:1.05rem}li p{margin:4px 0}
+.fc{display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0}
+a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
+.ad{margin-top:32px;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mut);font-size:.8rem}
+</style>
+<main>
+<h1>The AI Clock: how long is left?</h1>
+<p class="sub">Counting down to 1 January 2033, with the news on how fast AI is moving.</p>
+<div class="clock" role="timer"><div><span class="num" id="d">–</span><small>days</small></div><div><span class="num" id="h">–</span><small>hours</small></div><div><span class="num" id="m">–</span><small>minutes</small></div><div><span class="num" id="s">–</span><small>seconds</small></div></div>
+<p class="note">This is a symbolic date, not a prediction that AI will take over the world. It follows the Metaculus community forecast of a 50% chance of AGI by 2033, as summarised by <a href="https://agiscorecard.com/when-will-agi-arrive">AGI Scorecard</a>.</p>
+<h2>Latest AI news</h2>
+<ul>
+{{NEWS}}
+</ul>
+<footer><a href="/">Home</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></footer>
+</main>
+<script>
+const end=new Date('2033-01-01T00:00:00Z');
+function t(){let x=Math.max(0,Math.floor((end-Date.now())/1000));
+for(const [id,n] of [['d',86400],['h',3600],['m',60],['s',1]]){document.getElementById(id).textContent=String(Math.floor(x/n)).padStart(2,'0');x%=n}}
+t();setInterval(t,1000);
+</script>

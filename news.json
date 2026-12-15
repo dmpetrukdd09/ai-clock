@@ -1,0 +1,30 @@
+[
+ {
+  "date": "2026-12-10",
+  "source": "Anthropic",
+  "title": "Anthropic raises its AI misalignment risk rating",
+  "summary": "The risk of catastrophic misalignment moved from “very low” to “low”. Pretraining of the next frontier model is delayed to January.",
+  "url": "https://anthropic.com/news/risk-report-updates"
+ },
+ {
+  "date": "2026-12-10",
+  "source": "Google DeepMind",
+  "title": "AlphaFold Kinome releases over 150 million cell-signalling predictions",
+  "summary": "The predictions cover humans and five model organisms and shorten the list of candidates to test in the lab.",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "UK AI Security Institute",
+  "title": "An open-weight model performs comparably to a closed one on cyber ranges",
+  "summary": "Kimi K3.1 Pro completed one test network in 3 of 10 attempts, Claude Mythos 5 in 2 of 10.",
+  "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ {
+  "date": "2026-11-20",
+  "source": "MIT Technology Review",
+  "title": "The most misunderstood graph in AI gets a major update",
+  "summary": "METR's original plot showed the length of tasks AI could complete doubling every four months. Its new report relies partly on estimated human times.",
+  "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
+ }
+]
