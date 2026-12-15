@@ -9,7 +9,7 @@ ROOT = pathlib.Path(__file__).parent
 DATA = ROOT / "news.json"
 FEEDS = {
     "OpenAI": "https://openai.com/news/rss.xml",
-    "Google DeepMind": "https://deepmind.google/blog/rss.xml",
+    "Google AI": "https://blog.google/innovation-and-ai/technology/ai/rss/",
     "MIT News": "https://news.mit.edu/rss/topic/artificial-intelligence2",
     "MIT Technology Review": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "TechCrunch": "https://techcrunch.com/category/artificial-intelligence/feed/",
@@ -51,6 +51,7 @@ def build(news):
         summary = f"<p>{e['summary']}</p>" if e["summary"] else ""
         cards.append(f'<li><small>{e["date"]} · {e["source"]}</small>'
                      f'<h3><a href="{e["url"]}" rel="noopener">{e["title"]}</a></h3>{summary}</li>')
+    (ROOT / "public").mkdir(exist_ok=True)
     page = (ROOT / "template.html").read_text(encoding="utf-8")
     (ROOT / "public/index.html").write_text(page.replace("{{NEWS}}", "\n".join(cards)), encoding="utf-8")
 
