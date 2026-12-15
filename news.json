@@ -1,5 +1,243 @@
 [
  {
+  "date": "2026-12-15",
+  "source": "OpenAI",
+  "title": "The judgement bubble",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "OpenAI",
+  "title": "Dynamic Weird Machine Programming",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "OpenAI",
+  "title": "AI use is accelerating. So is the gap between companies.",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "OpenAI",
+  "title": "How Meesho lets AI clear low-risk pull requests",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Google AI",
+  "title": "A more helpful creative agent in Google Flow",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Google AI",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Google AI",
+  "title": "How scientists really use AI, according to new data",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Google AI",
+  "title": "3 things we learned from 60 million AI interactions",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "MIT Technology Review",
+  "title": "AI taught robots to think. Now they need to learn to move.",
+  "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "TechCrunch",
+  "title": "AI agents are running into a busywork problem",
+  "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "TechCrunch",
+  "title": "Nvidia reportedly pauses AI chip shipments to China",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "TechCrunch",
+  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "TechCrunch",
+  "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+  "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "TechCrunch",
+  "title": "Claude now lets you create widgets on iOS and Android",
+  "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Ars Technica",
+  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+  "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Ars Technica",
+  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+  "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "The Decoder",
+  "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+  "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "The Decoder",
+  "title": "Google opens background Computer Use to free Gemini Mac users",
+  "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "The Decoder",
+  "title": "Deepseek's newest model beat rivals on hacking performance and price",
+  "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "The Decoder",
+  "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+  "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "The Decoder",
+  "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+  "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Hugging Face",
+  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Hugging Face",
+  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Hugging Face",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Hugging Face",
+  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-15",
+  "source": "Hugging Face",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "OpenAI",
+  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+  "url": "https://openai.com/index/norad-tracks-santa-2026",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "MIT News",
+  "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+  "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "MIT Technology Review",
+  "title": "We might be easier to clone than we think",
+  "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "MIT Technology Review",
+  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "Ars Technica",
+  "title": "The free Gemini Agent begins rolling out in Gemini app today",
+  "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "Ars Technica",
+  "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+  "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-14",
+  "source": "NVIDIA",
+  "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+  "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-11",
+  "source": "MIT Technology Review",
+  "title": "Why dim software factories are the way forward",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-10",
   "source": "Anthropic",
   "title": "Anthropic raises its AI misalignment risk rating",
@@ -14,11 +252,88 @@
   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
  },
  {
+  "date": "2026-12-10",
+  "source": "Google AI",
+  "title": "New updates to SynthID Detector",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "source": "MIT News",
+  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+  "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "source": "Ars Technica",
+  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+  "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-10",
+  "source": "NVIDIA",
+  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "source": "MIT News",
+  "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+  "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "source": "MIT News",
+  "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+  "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "source": "MIT News",
+  "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+  "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-09",
+  "source": "MIT Technology Review",
+  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-08",
   "source": "UK AI Security Institute",
   "title": "An open-weight model performs comparably to a closed one on cyber ranges",
   "summary": "Kimi K3.1 Pro completed one test network in 3 of 10 attempts, Claude Mythos 5 in 2 of 10.",
   "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "NVIDIA",
+  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-07",
+  "source": "NVIDIA",
+  "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+  "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-07",
+  "source": "NVIDIA",
+  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+  "summary": ""
  },
  {
   "date": "2026-11-20",

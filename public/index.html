@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Clock: countdown to human-level AI</title>
+<meta name="description" content="A countdown to a symbolic AGI date, with fresh AI news and sources.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light}body{margin:0}small{color:var(--mut)}footer{margin-top:32px}
+
+:root{--bg:#eef1f7;--fg:#111628;--mut:#545d78;--line:#c9d0e2;--card:#fff;--acc:#3b33d6;--hot:#c2255c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 Onest,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,.num{font-family:Unbounded,system-ui,sans-serif;text-wrap:balance}
+h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2;margin:0 0 8px}
+h2{font-size:1.15rem;margin:48px 0 12px}
+.sub,.meta{color:var(--mut)}
+.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:28px 0 12px}
+.clock div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 4px;text-align:center;min-width:0}
+.num{display:block;font-size:clamp(1.4rem,7vw,2.8rem);font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums}
+.clock small,.meta{font:500 .75rem JetBrains Mono,monospace}
+.note{border:1px dashed var(--hot);border-radius:6px;padding:10px 14px;font-size:.9rem}
+ul{list-style:none;padding:0;margin:0}
+li{border-top:1px solid var(--line);padding:16px 0}
+li h3{margin:4px 0;font-size:1.05rem}li p{margin:4px 0}
+.fc{display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0}
+a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
+.ad{margin-top:32px;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mut);font-size:.8rem}
+</style>
+<main>
+<h1>The AI Clock: how long is left?</h1>
+<p class="sub">Counting down to 1 January 2033, with the news on how fast AI is moving.</p>
+<div class="clock" role="timer"><div><span class="num" id="d">–</span><small>days</small></div><div><span class="num" id="h">–</span><small>hours</small></div><div><span class="num" id="m">–</span><small>minutes</small></div><div><span class="num" id="s">–</span><small>seconds</small></div></div>
+<p class="note">This is a symbolic date, not a prediction that AI will take over the world. It follows the Metaculus community forecast of a 50% chance of AGI by 2033, as summarised by <a href="https://agiscorecard.com/when-will-agi-arrive">AGI Scorecard</a>.</p>
+<h2>Latest AI news</h2>
+<ul>
+<li><small>2026-12-15 · OpenAI</small><h3><a href="https://openai.com/index/the-judgement-bubble" rel="noopener">The judgement bubble</a></h3></li>
+<li><small>2026-12-15 · OpenAI</small><h3><a href="https://openai.com/index/dynamic-weird-machine-programming" rel="noopener">Dynamic Weird Machine Programming</a></h3></li>
+<li><small>2026-12-15 · OpenAI</small><h3><a href="https://openai.com/index/enterprise-ai-in-2027" rel="noopener">AI use is accelerating. So is the gap between companies.</a></h3></li>
+<li><small>2026-12-15 · OpenAI</small><h3><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" rel="noopener">How Meesho lets AI clear low-risk pull requests</a></h3></li>
+<li><small>2026-12-15 · Google AI</small><h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/" rel="noopener">A more helpful creative agent in Google Flow</a></h3></li>
+<li><small>2026-12-15 · Google AI</small><h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/" rel="noopener">How Gemini 4 is helping scientists accelerate their research</a></h3></li>
+<li><small>2026-12-15 · Google AI</small><h3><a href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/" rel="noopener">How scientists really use AI, according to new data</a></h3></li>
+<li><small>2026-12-15 · Google AI</small><h3><a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/" rel="noopener">3 things we learned from 60 million AI interactions</a></h3></li>
+<li><small>2026-12-15 · MIT Technology Review</small><h3><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/" rel="noopener">AI taught robots to think. Now they need to learn to move.</a></h3></li>
+<li><small>2026-12-15 · TechCrunch</small><h3><a href="https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/" rel="noopener">AI agents are running into a busywork problem</a></h3></li>
+<li><small>2026-12-15 · TechCrunch</small><h3><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" rel="noopener">Nvidia reportedly pauses AI chip shipments to China</a></h3></li>
+<li><small>2026-12-15 · TechCrunch</small><h3><a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/" rel="noopener">Freebuff raises $15M as it bets ads can pay for free AI tools</a></h3></li>
+<li><small>2026-12-15 · TechCrunch</small><h3><a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" rel="noopener">UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</a></h3></li>
+<li><small>2026-12-15 · TechCrunch</small><h3><a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" rel="noopener">Claude now lets you create widgets on iOS and Android</a></h3></li>
+<li><small>2026-12-15 · Ars Technica</small><h3><a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/" rel="noopener">Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</a></h3></li>
+<li><small>2026-12-15 · Ars Technica</small><h3><a href="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/" rel="noopener">Google announces Lyria 4 music AI with more &quot;creative control&quot;</a></h3></li>
+<li><small>2026-12-15 · The Decoder</small><h3><a href="https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/" rel="noopener">Companies are using more AI, but the leaders are pulling further ahead, OpenAI says</a></h3></li>
+<li><small>2026-12-15 · The Decoder</small><h3><a href="https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/" rel="noopener">Google opens background Computer Use to free Gemini Mac users</a></h3></li>
+<li><small>2026-12-15 · The Decoder</small><h3><a href="https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/" rel="noopener">Deepseek&#x27;s newest model beat rivals on hacking performance and price</a></h3></li>
+<li><small>2026-12-15 · The Decoder</small><h3><a href="https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/" rel="noopener">Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass</a></h3></li>
+<li><small>2026-12-15 · The Decoder</small><h3><a href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/" rel="noopener">Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus</a></h3></li>
+<li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" rel="noopener">NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</a></h3></li>
+<li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" rel="noopener">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h3></li>
+<li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/ibm-research/rad-tfm" rel="noopener">Building Robust and Domain-Adapted Tabular Foundation Models</a></h3></li>
+<li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/diffusersjs" rel="noopener">Introducing Diffusers.js: local image, video and music generation in your browser</a></h3></li>
+<li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/phonon-small" rel="noopener">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</a></h3></li>
+<li><small>2026-12-14 · OpenAI</small><h3><a href="https://openai.com/index/norad-tracks-santa-2026" rel="noopener">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a></h3></li>
+<li><small>2026-12-14 · MIT News</small><h3><a href="https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214" rel="noopener">Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing</a></h3></li>
+<li><small>2026-12-14 · MIT Technology Review</small><h3><a href="https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/" rel="noopener">We might be easier to clone than we think</a></h3></li>
+<li><small>2026-12-14 · MIT Technology Review</small><h3><a href="https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/" rel="noopener">Doctors are getting paid $500 an hour to create AI clones of themselves</a></h3></li>
+<li><small>2026-12-14 · Ars Technica</small><h3><a href="https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/" rel="noopener">The free Gemini Agent begins rolling out in Gemini app today</a></h3></li>
+<li><small>2026-12-14 · Ars Technica</small><h3><a href="https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/" rel="noopener">AI vultures devour remains of bankrupt companies and feast on employee data</a></h3></li>
+<li><small>2026-12-14 · NVIDIA</small><h3><a href="https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/" rel="noopener">What Should Companies Invest in When AI Models Keep Getting Better?</a></h3></li>
+<li><small>2026-12-11 · MIT Technology Review</small><h3><a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/" rel="noopener">Why dim software factories are the way forward</a></h3></li>
+<li><small>2026-12-10 · Anthropic</small><h3><a href="https://anthropic.com/news/risk-report-updates" rel="noopener">Anthropic raises its AI misalignment risk rating</a></h3><p>The risk of catastrophic misalignment moved from “very low” to “low”. Pretraining of the next frontier model is delayed to January.</p></li>
+<li><small>2026-12-10 · Google DeepMind</small><h3><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" rel="noopener">AlphaFold Kinome releases over 150 million cell-signalling predictions</a></h3><p>The predictions cover humans and five model organisms and shorten the list of candidates to test in the lab.</p></li>
+<li><small>2026-12-10 · Google AI</small><h3><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" rel="noopener">New updates to SynthID Detector</a></h3></li>
+<li><small>2026-12-10 · MIT News</small><h3><a href="https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210" rel="noopener">Reasoning system guides LLMs to choose the best problem-solving strategy</a></h3></li>
+<li><small>2026-12-10 · Ars Technica</small><h3><a href="https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/" rel="noopener">Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.</a></h3></li>
+<li><small>2026-12-10 · NVIDIA</small><h3><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></h3></li>
+</ul>
+<footer><a href="/">Home</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></footer>
+</main>
+<script>
+const end=new Date('2033-01-01T00:00:00Z');
+function t(){let x=Math.max(0,Math.floor((end-Date.now())/1000));
+for(const [id,n] of [['d',86400],['h',3600],['m',60],['s',1]]){document.getElementById(id).textContent=String(Math.floor(x/n)).padStart(2,'0');x%=n}}
+t();setInterval(t,1000);
+</script>
