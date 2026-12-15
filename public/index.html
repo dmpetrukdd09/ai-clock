@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
@@ -28,7 +29,11 @@ li h3{margin:4px 0;font-size:1.05rem}li p{margin:4px 0}
 .fc{display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0}
 a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
 .ad{margin-top:32px;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mut);font-size:.8rem}
+body{background:radial-gradient(ellipse 80% 60% at 15% 0%,color-mix(in srgb,var(--acc) 24%,transparent),transparent 70%),radial-gradient(ellipse 60% 50% at 95% 35%,color-mix(in srgb,var(--hot) 16%,transparent),transparent 70%),var(--bg);background-attachment:fixed}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.clock div{backdrop-filter:blur(6px);background:color-mix(in srgb,var(--card) 80%,transparent)}
 </style>
+<canvas id="bg" aria-hidden="true"></canvas>
 <main>
 <h1>The AI Clock: how long is left?</h1>
 <p class="sub">Counting down to 1 January 2033, with the news on how fast AI is moving.</p>
@@ -62,6 +67,8 @@ a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
 <li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/ibm-research/rad-tfm" rel="noopener">Building Robust and Domain-Adapted Tabular Foundation Models</a></h3></li>
 <li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/diffusersjs" rel="noopener">Introducing Diffusers.js: local image, video and music generation in your browser</a></h3></li>
 <li><small>2026-12-15 · Hugging Face</small><h3><a href="https://huggingface.co/blog/phonon-small" rel="noopener">Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB</a></h3></li>
+<li><small>2026-12-15 · TechCrunch</small><h3><a href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/" rel="noopener">Will a cuter robot get physical AI into homes faster?</a></h3></li>
+<li><small>2026-12-15 · The Decoder</small><h3><a href="https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/" rel="noopener">Anthropic rejects UK Parliament&#x27;s second request for unredacted AI safety report</a></h3></li>
 <li><small>2026-12-14 · OpenAI</small><h3><a href="https://openai.com/index/norad-tracks-santa-2026" rel="noopener">OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</a></h3></li>
 <li><small>2026-12-14 · MIT News</small><h3><a href="https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214" rel="noopener">Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing</a></h3></li>
 <li><small>2026-12-14 · MIT Technology Review</small><h3><a href="https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/" rel="noopener">We might be easier to clone than we think</a></h3></li>
@@ -74,8 +81,6 @@ a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
 <li><small>2026-12-10 · Google DeepMind</small><h3><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" rel="noopener">AlphaFold Kinome releases over 150 million cell-signalling predictions</a></h3><p>The predictions cover humans and five model organisms and shorten the list of candidates to test in the lab.</p></li>
 <li><small>2026-12-10 · Google AI</small><h3><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" rel="noopener">New updates to SynthID Detector</a></h3></li>
 <li><small>2026-12-10 · MIT News</small><h3><a href="https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210" rel="noopener">Reasoning system guides LLMs to choose the best problem-solving strategy</a></h3></li>
-<li><small>2026-12-10 · Ars Technica</small><h3><a href="https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/" rel="noopener">Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.</a></h3></li>
-<li><small>2026-12-10 · NVIDIA</small><h3><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></h3></li>
 </ul>
 <footer><a href="/">Home</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></footer>
 </main>
@@ -84,4 +89,21 @@ const end=new Date('2033-01-01T00:00:00Z');
 function t(){let x=Math.max(0,Math.floor((end-Date.now())/1000));
 for(const [id,n] of [['d',86400],['h',3600],['m',60],['s',1]]){document.getElementById(id).textContent=String(Math.floor(x/n)).padStart(2,'0');x%=n}}
 t();setInterval(t,1000);
+</script>
+<script>
+(function(){
+const c=document.getElementById('bg'),x=c.getContext('2d'),mq=matchMedia('(prefers-reduced-motion: reduce)');
+let w,h,pts=[];
+function size(){const d=devicePixelRatio||1;w=innerWidth;h=innerHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);
+const n=Math.min(80,Math.floor(w*h/20000));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}));draw()}
+function draw(){x.clearRect(0,0,w,h);const col=getComputedStyle(document.documentElement).getPropertyValue('--acc').trim()||'#3b33d6';
+x.strokeStyle=col;x.fillStyle=col;x.lineWidth=1;
+for(let i=0;i<pts.length;i++){const a=pts[i];
+for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+if(d<150){x.globalAlpha=(1-d/150)*.35;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+x.globalAlpha=.7;x.beginPath();x.arc(a.x,a.y,2,0,6.283);x.fill()}
+if(!mq.matches)for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}}
+function loop(){draw();if(!mq.matches)requestAnimationFrame(loop)}
+addEventListener('resize',size);size();if(!mq.matches)loop();
+})();
 </script>
