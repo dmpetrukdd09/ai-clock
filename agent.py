@@ -1,3 +1,4 @@
+
 """News agent: reads RSS feeds, stores new headlines, rebuilds public/index.html."""
 import html, json, pathlib, urllib.request
 import xml.etree.ElementTree as ET
@@ -12,6 +13,10 @@ FEEDS = {
     "MIT News": "https://news.mit.edu/rss/topic/artificial-intelligence2",
     "MIT Technology Review": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
     "TechCrunch": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "Ars Technica": "https://arstechnica.com/ai/feed/",
+    "The Decoder": "https://the-decoder.com/feed/",
+    "Hugging Face": "https://huggingface.co/blog/feed.xml",
+    "NVIDIA": "https://blogs.nvidia.com/feed/",
 }
 PER_FEED, KEEP = 5, 200
 
@@ -34,7 +39,7 @@ def parse(xml_bytes, source):
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "AIClockNewsBot/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/rss+xml, application/xml, text/xml, */*"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return r.read()
 
@@ -56,18 +61,22 @@ def main():
     ok = 0
     for source, url in FEEDS.items():
         try:
-            for item in parse(fetch(url), source):
+            items = parse(fetch(url), source)
+            added = 0
+            for item in items:
                 if item["url"] not in known:
                     news.append(item)
                     known.add(item["url"])
+                    added += 1
+            print(f"{source}: OK, {len(items)} found, {added} new")
             ok += 1
         except Exception as err:  # one broken feed must not stop the others
-            print(f"{source}: {err}")
+            print(f"{source}: FAILED - {type(err).__name__}: {err}")
     news = sorted(news, key=lambda n: n["date"], reverse=True)[:KEEP]
     DATA.write_text(json.dumps(news, ensure_ascii=False, indent=1), encoding="utf-8")
     build(news)
     if not ok:
-        raise SystemExit("All feeds failed")
+        raise SystemExit("All feeds failed - see the lines above for the reason")
 
 
 if __name__ == "__main__":
