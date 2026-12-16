@@ -35,6 +35,132 @@
   "summary": ""
  },
  {
+  "date": "2026-12-16",
+  "source": "OpenAI",
+  "title": "How Brex is testing Daybreak to speed up security reviews",
+  "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Google AI",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "MIT Technology Review",
+  "title": "Bots have taken over the internet. The data confirms it",
+  "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "MIT Technology Review",
+  "title": "Modernizing enterprise infrastructure for AI",
+  "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "MIT Technology Review",
+  "title": "Making data security an advantage in the AI era",
+  "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "TechCrunch",
+  "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+  "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "TechCrunch",
+  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "TechCrunch",
+  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "TechCrunch",
+  "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+  "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "TechCrunch",
+  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Ars Technica",
+  "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
+  "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Ars Technica",
+  "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+  "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "The Decoder",
+  "title": "AI isn't killing US jobs yet, Anthropic says",
+  "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "The Decoder",
+  "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+  "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "The Decoder",
+  "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+  "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "The Decoder",
+  "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
+  "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Hugging Face",
+  "title": "Hugging Face Memo Series",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Hugging Face",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "summary": ""
+ },
+ {
   "date": "2026-12-15",
   "source": "OpenAI",
   "title": "The judgement bubble",
