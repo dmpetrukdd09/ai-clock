@@ -2,22 +2,8 @@
  {
   "date": "2026-12-17",
   "source": "TechCrunch",
-  "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-  "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-  "summary": ""
- },
- {
-  "date": "2026-12-17",
-  "source": "TechCrunch",
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-  "summary": ""
- },
- {
-  "date": "2026-12-17",
-  "source": "TechCrunch",
-  "title": "How Higgsfield built a fast-growing business around AI video",
-  "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
   "summary": ""
  },
  {
@@ -25,13 +11,6 @@
   "source": "OpenAI",
   "title": "PerfectTed is making AI everyone’s advantage",
   "url": "https://openai.com/business/customer-stories/perfectted",
-  "summary": ""
- },
- {
-  "date": "2026-12-17",
-  "source": "MIT Technology Review",
-  "title": "These 10 charts show what changed in AI in 2026",
-  "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
   "summary": ""
  },
  {
@@ -77,10 +56,66 @@
   "summary": ""
  },
  {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
+  "source": "OpenAI",
+  "title": "Global post-election report",
+  "url": "https://openai.com/index/global-post-election-report",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
   "source": "TechCrunch",
-  "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-  "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+  "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+  "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "TechCrunch",
+  "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+  "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "TechCrunch",
+  "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+  "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "The Decoder",
+  "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+  "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "The Decoder",
+  "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+  "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "The Decoder",
+  "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+  "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "The Decoder",
+  "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+  "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-17",
+  "source": "Hugging Face",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
   "summary": ""
  },
  {
@@ -128,20 +163,6 @@
  {
   "date": "2026-12-16",
   "source": "MIT Technology Review",
-  "title": "Bots have taken over the internet. The data confirms it",
-  "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "MIT Technology Review",
-  "title": "Modernizing enterprise infrastructure for AI",
-  "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "MIT Technology Review",
   "title": "Making data security an advantage in the AI era",
   "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
   "summary": ""
@@ -156,29 +177,8 @@
  {
   "date": "2026-12-16",
   "source": "TechCrunch",
-  "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-  "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "TechCrunch",
-  "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-  "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "TechCrunch",
   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
   "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "TechCrunch",
-  "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-  "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
   "summary": ""
  },
  {
@@ -212,29 +212,8 @@
  {
   "date": "2026-12-16",
   "source": "The Decoder",
-  "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
-  "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "The Decoder",
   "title": "OpenAI's Skydive allegedly cheated at Minecraft the moment its human walked away",
   "url": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "Hugging Face",
-  "title": "Hugging Face Memo Series",
-  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "Hugging Face",
-  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-  "url": "https://huggingface.co/blog/tokenizers-v1-release",
   "summary": ""
  },
  {
@@ -249,13 +228,6 @@
   "source": "TechCrunch",
   "title": "State AGs say they don’t need new laws to rein in frontier AI",
   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "TechCrunch",
-  "title": "The unfolding Jensen Huang scandal: a timeline",
-  "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
   "summary": ""
  },
  {
@@ -316,20 +288,6 @@
  },
  {
   "date": "2026-12-15",
-  "source": "Google AI",
-  "title": "How scientists really use AI, according to new data",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Google AI",
-  "title": "3 things we learned from 60 million AI interactions",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
   "source": "MIT Technology Review",
   "title": "AI taught robots to think. Now they need to learn to move.",
   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -352,13 +310,6 @@
  {
   "date": "2026-12-15",
   "source": "TechCrunch",
-  "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-  "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "TechCrunch",
   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
   "summary": ""
@@ -368,20 +319,6 @@
   "source": "TechCrunch",
   "title": "Claude now lets you create widgets on iOS and Android",
   "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Ars Technica",
-  "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-  "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Ars Technica",
-  "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-  "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
   "summary": ""
  },
  {
@@ -403,13 +340,6 @@
   "source": "The Decoder",
   "title": "Deepseek's newest model beat rivals on hacking performance and price",
   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "The Decoder",
-  "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-  "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
   "summary": ""
  },
  {
@@ -438,13 +368,6 @@
   "source": "Hugging Face",
   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Hugging Face",
-  "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-  "url": "https://huggingface.co/blog/diffusersjs",
   "summary": ""
  },
  {
@@ -505,27 +428,6 @@
  },
  {
   "date": "2026-12-14",
-  "source": "MIT News",
-  "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-  "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-  "summary": ""
- },
- {
-  "date": "2026-12-14",
-  "source": "MIT Technology Review",
-  "title": "We might be easier to clone than we think",
-  "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-  "summary": ""
- },
- {
-  "date": "2026-12-14",
-  "source": "MIT Technology Review",
-  "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-  "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-  "summary": ""
- },
- {
-  "date": "2026-12-14",
   "source": "Ars Technica",
   "title": "The free Gemini Agent begins rolling out in Gemini app today",
   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
@@ -546,13 +448,6 @@
   "summary": ""
  },
  {
-  "date": "2026-12-11",
-  "source": "MIT Technology Review",
-  "title": "Why dim software factories are the way forward",
-  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-  "summary": ""
- },
- {
   "date": "2026-12-10",
   "source": "Anthropic",
   "title": "Anthropic raises its AI misalignment risk rating",
@@ -568,23 +463,9 @@
  },
  {
   "date": "2026-12-10",
-  "source": "Google AI",
-  "title": "New updates to SynthID Detector",
-  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-  "summary": ""
- },
- {
-  "date": "2026-12-10",
   "source": "MIT News",
   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-  "summary": ""
- },
- {
-  "date": "2026-12-10",
-  "source": "Ars Technica",
-  "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-  "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
   "summary": ""
  },
  {
@@ -597,13 +478,6 @@
  {
   "date": "2026-12-09",
   "source": "MIT News",
-  "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-  "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-  "summary": ""
- },
- {
-  "date": "2026-12-09",
-  "source": "MIT News",
   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
   "summary": ""
@@ -611,15 +485,15 @@
  {
   "date": "2026-12-09",
   "source": "MIT News",
-  "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-  "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+  "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+  "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
   "summary": ""
  },
  {
   "date": "2026-12-09",
-  "source": "MIT Technology Review",
-  "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-  "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+  "source": "MIT News",
+  "title": "Designing deep-learning models that require less memory and power when deployed",
+  "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
   "summary": ""
  },
  {
@@ -639,22 +513,22 @@
  {
   "date": "2026-12-07",
   "source": "NVIDIA",
-  "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-  "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-  "summary": ""
- },
- {
-  "date": "2026-12-07",
-  "source": "NVIDIA",
   "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
   "summary": ""
  },
  {
-  "date": "2026-11-20",
-  "source": "MIT Technology Review",
-  "title": "The most misunderstood graph in AI gets a major update",
-  "summary": "METR's original plot showed the length of tasks AI could complete doubling every four months. Its new report relies partly on estimated human times.",
-  "url": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/"
+  "date": "2026-12-03",
+  "source": "NVIDIA",
+  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-03",
+  "source": "NVIDIA",
+  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+  "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+  "summary": ""
  }
 ]
