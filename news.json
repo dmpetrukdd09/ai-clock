@@ -42,6 +42,83 @@
   "summary": ""
  },
  {
+  "date": "2026-12-18",
+  "source": "OpenAI",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "OpenAI",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "OpenAI",
+  "title": "Market beyond your means",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "TechCrunch",
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Ars Technica",
+  "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+  "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Ars Technica",
+  "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+  "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "The Decoder",
+  "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+  "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "The Decoder",
+  "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+  "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "The Decoder",
+  "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+  "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "The Decoder",
+  "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+  "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Hugging Face",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "summary": ""
+ },
+ {
   "date": "2026-12-17",
   "source": "TechCrunch",
   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
