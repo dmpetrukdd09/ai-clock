@@ -7,6 +7,118 @@
   "summary": ""
  },
  {
+  "date": "2026-12-21",
+  "source": "OpenAI",
+  "title": "Introducing OpenAI Voyager",
+  "url": "https://openai.com/index/voyager",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "OpenAI",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "OpenAI",
+  "title": "The next generation of game development",
+  "url": "https://openai.com/index/next-generation-game-development",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "TechCrunch",
+  "title": "Another AI employee leaves Google over frontier pacing concerns",
+  "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "TechCrunch",
+  "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+  "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "TechCrunch",
+  "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+  "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "TechCrunch",
+  "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+  "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "TechCrunch",
+  "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+  "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "TechCrunch",
+  "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+  "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "The Decoder",
+  "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+  "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "The Decoder",
+  "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+  "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "The Decoder",
+  "title": "New York requires AI developers to disclose what data they train their models on",
+  "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "The Decoder",
+  "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+  "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "The Decoder",
+  "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+  "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "The Decoder",
+  "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+  "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Hugging Face",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+  "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+  "summary": ""
+ },
+ {
   "date": "2026-12-20",
   "source": "The Decoder",
   "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
