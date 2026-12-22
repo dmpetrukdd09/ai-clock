@@ -1,3 +1,7 @@
+
+
+
+
 """News agent: reads RSS feeds, stores new headlines, rebuilds public/index.html."""
 import html, json, pathlib, urllib.request
 import xml.etree.ElementTree as ET
@@ -60,18 +64,25 @@ def fetch(url):
 
 
 def build(news):
-    cards = []
+    days = {}
     for n in news[:40]:
-        e = {k: html.escape(v) for k, v in n.items()}
-        summary = f"<p>{e['summary']}</p>" if e["summary"] else ""
-        cards.append(f'<li><small>{e["date"]} · {e["source"]}</small>'
-                     f'<h3><a href="{e["url"]}" rel="noopener">{e["title"]}</a></h3>{summary}</li>')
+        days.setdefault(n["date"], []).append(n)
+    parts = []
+    for day in sorted(days, reverse=True):
+        label = datetime.fromisoformat(day).strftime("%A, %d %B %Y").replace(" 0", " ")
+        cards = "".join(
+            f'<li class="card"><span class="chip">{html.escape(n["source"])}</span>'
+            f'<a href="{html.escape(n["url"])}" rel="noopener">{html.escape(n["title"])}</a></li>'
+            for n in days[day])
+        parts.append(f'<div class="day"><h3>{label}</h3><ul class="cards">{cards}</ul></div>')
     (ROOT / "public").mkdir(exist_ok=True)
     today = datetime.now(timezone.utc).date().isoformat()
     page = (ROOT / "template.html").read_text(encoding="utf-8")
-    page = page.replace("{{NEWS}}", "\n".join(cards)).replace("{{SITE}}", SITE).replace("{{TODAY}}", today)
+    page = page.replace("{{NEWS}}", "\n".join(parts)).replace("{{SITE}}", SITE).replace("{{TODAY}}", today)
     (ROOT / "public/index.html").write_text(page, encoding="utf-8")
-    pages = [("/", today, "daily", "1.0"), ("/about.html", None, "yearly", "0.3"), ("/privacy.html", None, "yearly", "0.2")]
+    pages = [("/", today, "daily", "1.0"), ("/forecasts.html", None, "weekly", "0.8"),
+             ("/weekly.html", None, "weekly", "0.8"), ("/about.html", None, "yearly", "0.3"),
+             ("/privacy.html", None, "yearly", "0.2")]
     urls = "".join(
         f"<url><loc>{SITE}{path}</loc>" + (f"<lastmod>{mod}</lastmod>" if mod else "") +
         f"<changefreq>{freq}</changefreq><priority>{prio}</priority></url>\n" for path, mod, freq, prio in pages)
