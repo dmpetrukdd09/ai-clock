@@ -1,80 +1,54 @@
+
 <!doctype html>
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The AI Clock: countdown to human-level AI</title>
-<meta name="description" content="A countdown to 2033, the date the Metaculus community gives a 50% chance of human-level AI, plus daily AI news with links to the sources.">
+<meta name="description" content="A live countdown to the dates forecasters give for human-level AI, a chart comparing their forecasts, and daily AI news with links to the sources.">
 <meta name="google-site-verification" content="u9tPzC_t6bdeMFW9CsBeHCSd1Mn5XHxTOLNRqJGOeME">
 <link rel="canonical" href="{{SITE}}/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The AI Clock">
-<meta property="og:title" content="The AI Clock: how long is left?">
-<meta property="og:description" content="A live countdown to a symbolic AGI date and the latest AI news.">
+<meta property="og:title" content="The AI Clock: countdown to human-level AI">
+<meta property="og:description" content="A live countdown to the dates forecasters give for human-level AI, a chart comparing their forecasts, and daily AI news with links to the sources.">
 <meta property="og:url" content="{{SITE}}/">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="The AI Clock: how long is left?">
-<meta name="twitter:description" content="A live countdown to a symbolic AGI date and the latest AI news.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"The AI Clock","url":"{{SITE}}/","inLanguage":"en","dateModified":"{{TODAY}}"}</script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
-<style>
-:root{color-scheme:light}body{margin:0}small{color:var(--mut)}footer{margin-top:32px}
-
-:root{--bg:#eef1f7;--fg:#111628;--mut:#545d78;--line:#c9d0e2;--card:#fff;--acc:#3b33d6;--hot:#c2255c}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 Onest,system-ui,sans-serif}
-main{max-width:760px;margin:auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,.num{font-family:Unbounded,system-ui,sans-serif;text-wrap:balance}
-h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:48px 0 12px}
-.sub,.meta{color:var(--mut)}
-.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:28px 0 12px}
-.clock div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 4px;text-align:center;min-width:0}
-.num{display:block;font-size:clamp(1.4rem,7vw,2.8rem);font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums}
-.clock small,.meta{font:500 .75rem JetBrains Mono,monospace}
-.note{border:1px dashed var(--hot);border-radius:6px;padding:10px 14px;font-size:.9rem}
-ul{list-style:none;padding:0;margin:0}
-li{border-top:1px solid var(--line);padding:16px 0}
-li h3{margin:4px 0;font-size:1.05rem}li p{margin:4px 0}
-.fc{display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0}
-a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
-.ad{margin-top:32px;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mut);font-size:.8rem}
-body{background:radial-gradient(ellipse 80% 60% at 15% 0%,color-mix(in srgb,var(--acc) 24%,transparent),transparent 70%),radial-gradient(ellipse 60% 50% at 95% 35%,color-mix(in srgb,var(--hot) 16%,transparent),transparent 70%),var(--bg);background-attachment:fixed}
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-.clock div{backdrop-filter:blur(6px);background:color-mix(in srgb,var(--card) 80%,transparent)}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<body>
 <canvas id="bg" aria-hidden="true"></canvas>
-<main>
-<h1>The AI Clock: how long is left?</h1>
-<p class="sub">Counting down to 1 January 2033, with the news on how fast AI is moving.</p>
-<div class="clock" role="timer"><div><span class="num" id="d">–</span><small>days</small></div><div><span class="num" id="h">–</span><small>hours</small></div><div><span class="num" id="m">–</span><small>minutes</small></div><div><span class="num" id="s">–</span><small>seconds</small></div></div>
-<p class="note">This is a symbolic date, not a prediction that AI will take over the world. It follows the Metaculus community forecast of a 50% chance of AGI by 2033, as summarised by <a href="https://agiscorecard.com/when-will-agi-arrive">AGI Scorecard</a>.</p>
-<h2>Latest AI news</h2>
-<ul>
-{{NEWS}}
-</ul>
-<footer><a href="/">Home</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></footer>
+<header class="nav"><div class="wrap"><a class="brand" href="/"><span class="live"></span>The AI Clock</a><nav aria-label="Main"><ul><li><a href="/" aria-current="page">Clock</a></li><li><a href="/forecasts.html">Forecasts</a></li><li><a href="/weekly.html">Weekly</a></li><li><a href="/about.html">About</a></li></ul></nav></div></header>
+<main class="wrap">
+<div class="hero">
+<div class="eyebrow">Live countdown</div>
+<h1>How long until <em>human-level AI</em>?</h1>
+<p class="lead">Pick a forecaster and watch the clock. The dates differ by decades, and that gap is the story.</p>
+<div class="chips" id="chips" role="group" aria-label="Choose a forecast"></div>
+<div class="clock" role="timer" aria-label="Time left until the chosen forecast date">
+<div><span class="num" id="d">2000</span><small>days</small></div><div><span class="num" id="h">00</span><small>hours</small></div><div><span class="num" id="m">00</span><small>minutes</small></div><div><span class="num" id="s">00</span><small>seconds</small></div></div>
+<p class="scn"><b id="scn-name">Metaculus crowd</b>: <span id="scn">Metaculus community median for the first general AI system. Recent readings range from Sep 2030 to Nov 2031, so 1 Jan 2031 is an approximation.</span></p>
+</div>
+
+<section><h2>Where the forecasts sit</h2><p class="sec-lead">Lab leaders cluster in 2026–2031. Forecasting crowds are close behind. Researchers surveyed in 2023 said 2047.</p>
+<div class="panel"><div class="plot" role="img" aria-label="Chart of when forecasters expect human-level AI, from 2026 to 2048">
+<div class="prow"><div><b>Elon Musk</b><small>end of 2026–27</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark" style="left:4.55%;width:4.55%"></span></div></div>
+<div class="prow"><div><b>Dario Amodei</b><small>late 2026–early 2027</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark" style="left:3.41%;width:2.27%"></span></div></div>
+<div class="prow"><div><b>Aschenbrenner</b><small>2027</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark" style="left:4.55%;width:4.55%"></span></div></div>
+<div class="prow"><div><b>AI 2027 authors</b><small>Nov 2027–Jan 2030</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark" style="left:8.41%;width:9.77%"></span></div></div>
+<div class="prow"><div><b>Ray Kurzweil</b><small>2029</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark" style="left:13.64%;width:4.55%"></span></div></div>
+<div class="prow"><div><b>Demis Hassabis</b><small>about 2030–31</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark" style="left:18.18%;width:4.55%"></span></div></div>
+<div class="prow"><div><b>Metaculus crowd</b><small>Sep 2030–Nov 2031</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark crowd" style="left:21.36%;width:5.45%"></span></div></div>
+<div class="prow"><div><b>AI researchers (2023)</b><small>50% by 2047</small></div><div class="track" style="background:linear-gradient(var(--line),var(--line)) 0.00% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 18.18% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 40.91% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 63.64% 0/1px 100% no-repeat,linear-gradient(var(--line),var(--line)) 86.36% 0/1px 100% no-repeat"><span class="mark crowd" style="left:95.45%;width:4.55%"></span></div></div>
+<div class="prow"><div></div><div class="axis"><span style="left:0.00%">2026</span><span style="left:18.18%">2030</span><span style="left:40.91%">2035</span><span style="left:63.64%">2040</span><span style="left:86.36%">2045</span><span class="nowline" data-now><i>today</i></span></div></div></div>
+<div class="legend"><span><i></i>Lab leaders and authors</span><span><i class="crowd"></i>Forecasting communities and surveys</span></div><a class="btnlink" href="/forecasts.html">See all nine forecasts</a></div></section>
+
+<section><h2>This week</h2><p class="sec-lead">Five stories with sources and one line on why each matters: agents that drift off task, a research model for select partners, new Claude models, a cyber warning and New York’s transparency laws.</p>
+<a class="btnlink" href="/weekly.html">Read the weekly digest</a></section>
+
+<section><h2>Latest AI news</h2><p class="sec-lead">Collected every six hours from OpenAI, Google, MIT, TechCrunch, Ars Technica, The Decoder and others. Each card links to the original article.</p>
+{{NEWS}}</section>
 </main>
-<script>
-const end=new Date('2033-01-01T00:00:00Z');
-function t(){let x=Math.max(0,Math.floor((end-Date.now())/1000));
-for(const [id,n] of [['d',86400],['h',3600],['m',60],['s',1]]){document.getElementById(id).textContent=String(Math.floor(x/n)).padStart(2,'0');x%=n}}
-t();setInterval(t,1000);
-</script>
-<script>
-(function(){
-const c=document.getElementById('bg'),x=c.getContext('2d'),mq=matchMedia('(prefers-reduced-motion: reduce)');
-let w,h,pts=[];
-function size(){const d=devicePixelRatio||1;w=innerWidth;h=innerHeight;c.width=w*d;c.height=h*d;x.setTransform(d,0,0,d,0,0);
-const n=Math.min(80,Math.floor(w*h/20000));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3}));draw()}
-function draw(){x.clearRect(0,0,w,h);const col=getComputedStyle(document.documentElement).getPropertyValue('--acc').trim()||'#3b33d6';
-x.strokeStyle=col;x.fillStyle=col;x.lineWidth=1;
-for(let i=0;i<pts.length;i++){const a=pts[i];
-for(let j=i+1;j<pts.length;j++){const b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
-if(d<150){x.globalAlpha=(1-d/150)*.35;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
-x.globalAlpha=.7;x.beginPath();x.arc(a.x,a.y,2,0,6.283);x.fill()}
-if(!mq.matches)for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1}}
-function loop(){draw();if(!mq.matches)requestAnimationFrame(loop)}
-addEventListener('resize',size);size();if(!mq.matches)loop();
-})();
-</script>
+<footer><div class="wrap"><span>© The AI Clock. Headlines link to their original publishers.</span><span><a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/forecasts.html">Forecasts</a></span></div></footer>
+<script src="/site.js"></script>
+</body>
