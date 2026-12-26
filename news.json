@@ -42,6 +42,13 @@
   "summary": ""
  },
  {
+  "date": "2026-12-26",
+  "source": "TechCrunch",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-25",
   "source": "The Decoder",
   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
@@ -1391,12 +1398,5 @@
   "title": "An open-weight model performs comparably to a closed one on cyber ranges",
   "summary": "Kimi K3.1 Pro completed one test network in 3 of 10 attempts, Claude Mythos 5 in 2 of 10.",
   "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
- },
- {
-  "date": "2026-12-08",
-  "source": "NVIDIA",
-  "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-  "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-  "summary": ""
  }
 ]
