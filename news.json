@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+  "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+  "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+  "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+  "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Researchers test AI agents on cloning popular open-source software without source code",
+  "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+  "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-25",
   "source": "The Decoder",
   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
@@ -1355,27 +1397,6 @@
   "source": "NVIDIA",
   "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-  "summary": ""
- },
- {
-  "date": "2026-12-07",
-  "source": "NVIDIA",
-  "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-  "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-  "summary": ""
- },
- {
-  "date": "2026-12-03",
-  "source": "NVIDIA",
-  "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-  "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-  "summary": ""
- },
- {
-  "date": "2026-12-03",
-  "source": "NVIDIA",
-  "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-  "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
   "summary": ""
  }
 ]
