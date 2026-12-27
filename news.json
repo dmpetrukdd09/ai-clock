@@ -7,6 +7,34 @@
   "summary": ""
  },
  {
+  "date": "2026-12-27",
+  "source": "TechCrunch",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-27",
+  "source": "The Decoder",
+  "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+  "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-27",
+  "source": "The Decoder",
+  "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+  "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-27",
+  "source": "The Decoder",
+  "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+  "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-26",
   "source": "The Decoder",
   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
@@ -1370,33 +1398,5 @@
   "title": "Anthropic raises its AI misalignment risk rating",
   "summary": "The risk of catastrophic misalignment moved from “very low” to “low”. Pretraining of the next frontier model is delayed to January.",
   "url": "https://anthropic.com/news/risk-report-updates"
- },
- {
-  "date": "2026-12-10",
-  "source": "Google DeepMind",
-  "title": "AlphaFold Kinome releases over 150 million cell-signalling predictions",
-  "summary": "The predictions cover humans and five model organisms and shorten the list of candidates to test in the lab.",
-  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
- },
- {
-  "date": "2026-12-10",
-  "source": "MIT News",
-  "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-  "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-  "summary": ""
- },
- {
-  "date": "2026-12-10",
-  "source": "NVIDIA",
-  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-  "summary": ""
- },
- {
-  "date": "2026-12-09",
-  "source": "MIT News",
-  "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
-  "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
-  "summary": ""
  }
 ]
