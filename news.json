@@ -49,6 +49,20 @@
   "summary": ""
  },
  {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+  "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-26",
+  "source": "The Decoder",
+  "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+  "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-25",
   "source": "The Decoder",
   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
@@ -1384,19 +1398,5 @@
   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
   "summary": ""
- },
- {
-  "date": "2026-12-09",
-  "source": "MIT News",
-  "title": "Designing deep-learning models that require less memory and power when deployed",
-  "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-  "summary": ""
- },
- {
-  "date": "2026-12-08",
-  "source": "UK AI Security Institute",
-  "title": "An open-weight model performs comparably to a closed one on cyber ranges",
-  "summary": "Kimi K3.1 Pro completed one test network in 3 of 10 attempts, Claude Mythos 5 in 2 of 10.",
-  "url": "https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
  }
 ]
