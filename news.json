@@ -35,6 +35,20 @@
   "summary": ""
  },
  {
+  "date": "2026-12-27",
+  "source": "TechCrunch",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-27",
+  "source": "TechCrunch",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-26",
   "source": "The Decoder",
   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
@@ -1064,6 +1078,13 @@
   "summary": ""
  },
  {
+  "date": "2026-12-17",
+  "source": "NVIDIA",
+  "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+  "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-16",
   "source": "OpenAI",
   "title": "How Deutsche Telekom turns conversation into connection",
@@ -1377,26 +1398,5 @@
   "title": "The free Gemini Agent begins rolling out in Gemini app today",
   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
   "summary": ""
- },
- {
-  "date": "2026-12-14",
-  "source": "Ars Technica",
-  "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-  "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-  "summary": ""
- },
- {
-  "date": "2026-12-14",
-  "source": "NVIDIA",
-  "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-  "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-  "summary": ""
- },
- {
-  "date": "2026-12-10",
-  "source": "Anthropic",
-  "title": "Anthropic raises its AI misalignment risk rating",
-  "summary": "The risk of catastrophic misalignment moved from “very low” to “low”. Pretraining of the next frontier model is delayed to January.",
-  "url": "https://anthropic.com/news/risk-report-updates"
  }
 ]
