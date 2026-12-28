@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-28",
+  "source": "Ars Technica",
+  "title": "2026 was the year that AI changed security forever",
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-28",
+  "source": "The Decoder",
+  "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+  "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-28",
+  "source": "The Decoder",
+  "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+  "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-28",
+  "source": "The Decoder",
+  "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+  "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-27",
   "source": "The Decoder",
   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
@@ -1369,34 +1397,6 @@
   "source": "TechCrunch",
   "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "TechCrunch",
-  "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-  "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "TechCrunch",
-  "title": "A new kind of cyberattack is targeting coding agents",
-  "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-  "summary": ""
- },
- {
-  "date": "2026-12-14",
-  "source": "OpenAI",
-  "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-  "url": "https://openai.com/index/norad-tracks-santa-2026",
-  "summary": ""
- },
- {
-  "date": "2026-12-14",
-  "source": "Ars Technica",
-  "title": "The free Gemini Agent begins rolling out in Gemini app today",
-  "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
   "summary": ""
  }
 ]
