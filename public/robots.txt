@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ai-clock.dmpetruk-dd.workers.dev/sitemap.xml
+Sitemap: https://agispread.com/sitemap.xml
