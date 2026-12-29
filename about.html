@@ -2,31 +2,28 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | The AI Clock</title>
-<meta name="description" content="About">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
-<style>
-:root{color-scheme:light}body{margin:0}small{color:var(--mut)}footer{margin-top:32px}
-
-:root{--bg:#eef1f7;--fg:#111628;--mut:#545d78;--line:#c9d0e2;--card:#fff;--acc:#3b33d6;--hot:#c2255c}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d1020;--fg:#e9ecf8;--mut:#9aa3c2;--line:#2b3150;--card:#151a30;--acc:#9d97ff;--hot:#ff6b9d;color-scheme:dark}
-body{background:var(--bg);color:var(--fg);font:16px/1.6 Onest,system-ui,sans-serif}
-main{max-width:760px;margin:auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,.num{font-family:Unbounded,system-ui,sans-serif;text-wrap:balance}
-h1{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.2;margin:0 0 8px}
-h2{font-size:1.15rem;margin:48px 0 12px}
-.sub,.meta{color:var(--mut)}
-.clock{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:28px 0 12px}
-.clock div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 4px;text-align:center;min-width:0}
-.num{display:block;font-size:clamp(1.4rem,7vw,2.8rem);font-weight:800;color:var(--acc);font-variant-numeric:tabular-nums}
-.clock small,.meta{font:500 .75rem JetBrains Mono,monospace}
-.note{border:1px dashed var(--hot);border-radius:6px;padding:10px 14px;font-size:.9rem}
-ul{list-style:none;padding:0;margin:0}
-li{border-top:1px solid var(--line);padding:16px 0}
-li h3{margin:4px 0;font-size:1.05rem}li p{margin:4px 0}
-.fc{display:grid;grid-template-columns:1fr auto;gap:12px;padding:8px 0}
-a{color:var(--acc)}a:focus-visible{outline:2px solid var(--hot)}
-.ad{margin-top:32px;border:1px dashed var(--line);border-radius:6px;padding:24px;text-align:center;color:var(--mut);font-size:.8rem}
-</style>
-<main><h1>About</h1><p>The AI Clock tracks AI progress. Headlines are collected automatically from the named sources and link to the original articles. The countdown date is symbolic.</p><p>Contact: [dmpetruk.dd@gmail.com]</p><footer><a href="/">Home</a> · <a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></footer></main>
+<title>About | AGI Spread</title>
+<meta name="description" content="What AGI Spread is, how the news is collected and how the forecasts are compiled.">
+<meta name="google-site-verification" content="u9tPzC_t6bdeMFW9CsBeHCSd1Mn5XHxTOLNRqJGOeME">
+<link rel="canonical" href="https://agispread.com/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AGI Spread">
+<meta property="og:title" content="About | AGI Spread">
+<meta property="og:description" content="What AGI Spread is, how the news is collected and how the forecasts are compiled.">
+<meta property="og:url" content="https://agispread.com/about.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Onest:wght@400;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="/style.css">
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<header class="nav"><div class="wrap"><a class="brand" href="/"><span class="live"></span>AGI Spread</a><nav aria-label="Main"><ul><li><a href="/">Clock</a></li><li><a href="/forecasts.html">Forecasts</a></li><li><a href="/weekly.html">Weekly</a></li><li><a href="/about.html" aria-current="page">About</a></li></ul></nav></div></header>
+<main class="wrap"><div class="hero"><div class="eyebrow">About</div><h1>About <em>AGI Spread</em></h1></div>
+<div class="panel digest" style="margin-top:0">
+<h3>What this is</h3><p>AGI Spread counts down to dates that well-known forecasters give for human-level AI. The countdown is not a prediction that AI will take over the world. Nobody knows when or whether it reaches that level, and you can switch the clock between seven different forecasts.</p>
+<h3 style="margin-top:22px">Where the news comes from</h3><p>Headlines are collected automatically every six hours from the RSS feeds of OpenAI, Google, MIT, TechCrunch, Ars Technica, The Decoder, Hugging Face and NVIDIA. A keyword filter keeps stories about models, safety, policy, compute and jobs. Every headline links to the original publisher, and we do not copy their articles.</p>
+<h3 style="margin-top:22px">How the forecasts and digests are made</h3><p>The <a href="/forecasts.html">forecasts page</a> lists each forecast with its date, definition and source. The <a href="/weekly.html">weekly digest</a> is drafted with AI assistance from the sources it links to. Numbers that come from companies are labelled as company-reported.</p>
+<h3 style="margin-top:22px">Corrections</h3><p>If you see an error, write to [your email] and we will fix it and note the change.</p>
+</div></main>
+<footer><div class="wrap"><span>© AGI Spread. Headlines link to their original publishers.</span><span><a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/forecasts.html">Forecasts</a></span></div></footer>
+<script src="/site.js"></script>
+</body>

@@ -1,7 +1,3 @@
-
-
-
-
 """News agent: reads RSS feeds, stores new headlines, rebuilds public/index.html."""
 import html, json, pathlib, urllib.request
 import xml.etree.ElementTree as ET
@@ -22,7 +18,7 @@ FEEDS = {
     "NVIDIA": "https://blogs.nvidia.com/feed/",
 }
 PER_FEED, KEEP = 8, 200
-SITE = "https://ai-clock.dmpetruk-dd.workers.dev"  # replace with your own domain later
+SITE = "https://agispread.com"
 TRUSTED = {"OpenAI", "Anthropic", "Google DeepMind", "UK AI Security Institute"}
 KEYWORDS = [
     "agi", "superintelligence", "frontier", "safety", "alignment", "misalignment", "risk", "regulat",
