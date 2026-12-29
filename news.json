@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-29",
+  "source": "The Decoder",
+  "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+  "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-29",
+  "source": "The Decoder",
+  "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+  "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-29",
+  "source": "The Decoder",
+  "title": "Amazon's Health AI points out potential security flaws in its own code",
+  "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-29",
+  "source": "The Decoder",
+  "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+  "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-28",
   "source": "Ars Technica",
   "title": "2026 was the year that AI changed security forever",
@@ -1369,34 +1397,6 @@
   "source": "The Decoder",
   "title": "Deepseek's newest model beat rivals on hacking performance and price",
   "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "The Decoder",
-  "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-  "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Hugging Face",
-  "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Hugging Face",
-  "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "Hugging Face",
-  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
   "summary": ""
  }
 ]
