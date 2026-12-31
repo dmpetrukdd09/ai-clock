@@ -7,6 +7,20 @@
   "summary": ""
  },
  {
+  "date": "2026-12-31",
+  "source": "The Decoder",
+  "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+  "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+  "summary": ""
+ },
+ {
+  "date": "2026-12-31",
+  "source": "The Decoder",
+  "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+  "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-30",
   "source": "The Decoder",
   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
@@ -1383,20 +1397,6 @@
   "source": "OpenAI",
   "title": "The judgement bubble",
   "url": "https://openai.com/index/the-judgement-bubble",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "OpenAI",
-  "title": "Dynamic Weird Machine Programming",
-  "url": "https://openai.com/index/dynamic-weird-machine-programming",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "OpenAI",
-  "title": "AI use is accelerating. So is the gap between companies.",
-  "url": "https://openai.com/index/enterprise-ai-in-2027",
   "summary": ""
  }
 ]
