@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-31",
+  "source": "The Decoder",
+  "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+  "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-30",
   "source": "The Decoder",
   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
@@ -1390,13 +1397,6 @@
   "source": "OpenAI",
   "title": "AI use is accelerating. So is the gap between companies.",
   "url": "https://openai.com/index/enterprise-ai-in-2027",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "OpenAI",
-  "title": "How Meesho lets AI clear low-risk pull requests",
-  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
   "summary": ""
  }
 ]
