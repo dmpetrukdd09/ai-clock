@@ -63,6 +63,13 @@
   "summary": ""
  },
  {
+  "date": "2026-12-30",
+  "source": "Hugging Face",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "summary": ""
+ },
+ {
   "date": "2026-12-29",
   "source": "The Decoder",
   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
@@ -1390,13 +1397,6 @@
   "source": "The Decoder",
   "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
   "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
-  "summary": ""
- },
- {
-  "date": "2026-12-15",
-  "source": "OpenAI",
-  "title": "The judgement bubble",
-  "url": "https://openai.com/index/the-judgement-bubble",
   "summary": ""
  }
 ]
