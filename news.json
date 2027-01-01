@@ -1,5 +1,19 @@
 [
  {
+  "date": "2027-01-01",
+  "source": "The Decoder",
+  "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+  "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+  "summary": ""
+ },
+ {
+  "date": "2027-01-01",
+  "source": "The Decoder",
+  "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+  "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+  "summary": ""
+ },
+ {
   "date": "2026-12-31",
   "source": "The Decoder",
   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
@@ -1383,20 +1397,6 @@
   "source": "TechCrunch",
   "title": "State AGs say they don’t need new laws to rein in frontier AI",
   "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "The Decoder",
-  "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
-  "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "The Decoder",
-  "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
-  "url": "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden/",
   "summary": ""
  }
 ]
