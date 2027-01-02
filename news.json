@@ -1,5 +1,19 @@
 [
  {
+  "date": "2027-01-02",
+  "source": "The Decoder",
+  "title": "China's proposed AI law would protect open-source developers from liability",
+  "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+  "summary": ""
+ },
+ {
+  "date": "2027-01-02",
+  "source": "The Decoder",
+  "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+  "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+  "summary": ""
+ },
+ {
   "date": "2027-01-01",
   "source": "The Decoder",
   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
@@ -1383,20 +1397,6 @@
   "source": "Ars Technica",
   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "The Decoder",
-  "title": "AI isn't killing US jobs yet, Anthropic says",
-  "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-  "summary": ""
- },
- {
-  "date": "2026-12-16",
-  "source": "The Decoder",
-  "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
-  "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
   "summary": ""
  }
 ]
